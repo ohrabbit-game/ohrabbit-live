@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "mails": [
+    {
+      "id": "github_live_test_001",
+      "category": "gift",
+      "sortOrder": 200,
+      "expiresUtc": "2027-12-31",
+      "rewardType": "energy",
+      "rewardAmount": 777,
+      "title": {
+        "ko": "GitHub 원격 선물 도착!",
+        "en": "GitHub Live Gift Arrived!",
+        "ja": "GitHubリモートギフト到着！",
+        "de": "GitHub-Live-Geschenk eingetroffen!",
+        "ru": "Подарок с GitHub доставлен!",
+        "zh-Hans": "GitHub 远程礼物已送达！",
+        "zh-Hant": "GitHub 遠端禮物已送達！",
+        "es": "¡Regalo remoto de GitHub recibido!",
+        "pt-BR": "Presente remoto do GitHub chegou!",
+        "fr": "Cadeau distant GitHub reçu !"
+      },
+      "body": {
+        "ko": "게임 패치 없이 GitHub에서 바로 보낸 테스트 선물입니다!\n777 에너지를 받아가세요.",
+        "en": "This test gift was sent live from GitHub without a game patch!\nEnjoy 777 Energy.",
+        "ja": "パッチなしでGitHubから送信したテストギフトです！\n777エネルギーを受け取ってください。",
+        "de": "Dieses Testgeschenk wurde live über GitHub ohne Patch gesendet!\nViel Spaß mit 777 Energie.",
+        "ru": "Этот тестовый подарок отправлен напрямую с GitHub без патча!\nПолучите 777 энергии.",
+        "zh-Hans": "这是无需更新游戏、直接从 GitHub 发送的测试礼物！\n请查收 777 能量。",
+        "zh-Hant": "這是無需更新遊戲、直接從 GitHub 發送的測試禮物！\n請查收 777 能量。",
+        "es": "¡Este regalo de prueba se envió desde GitHub sin parche!\nDisfruta de 777 de energía.",
+        "pt-BR": "Este presente de teste foi enviado do GitHub sem atualização!\nAproveite 777 de energia.",
+        "fr": "Ce cadeau test a été envoyé depuis GitHub sans mise à jour !\nProfitez de 777 d'énergie."
+      }
+    }
+  ]
+}
